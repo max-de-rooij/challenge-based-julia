@@ -1,0 +1,8 @@
+The factorial of a non-negative integer n is the product of all positive integers less than or equal to n. It is denoted by n! and is defined as follows:
+
+- 0! = 1 (by definition)
+- n! = n × (n - 1) × (n - 2) ... × 1 for n > 0
+
+Your task is to implement a function `my_factorial(n)` that calculates the factorial of a given number `n` using a loop. Use `@time` to measure how long it takes to compute the factorial of 10, 50, and 100. Compare the results to Julia's built-in factorial functionality.
+
+You can use a for loop to iterate through the numbers from 1 to n and multiply them together to get the factorial.

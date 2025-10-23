@@ -1,0 +1,1 @@
+Start by defining the first two Fibonacci numbers, 0 and 1. Then, use a loop to calculate the subsequent numbers in the sequence by summing the two preceding numbers. Continue this process until you reach the nth number.
